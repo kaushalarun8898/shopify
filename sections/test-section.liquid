@@ -1,0 +1,493 @@
+  <main class="rr_main">
+    <section class="test_section">
+      <div class="test_wrapper">
+        <div class="test__section">
+          <div class="test_row">
+            <div class="col_test">
+              <div class="top_head">
+                <h1>
+                  {{ section.settings.heading }}
+                </h1>
+                <p class="body_text">
+                  {{ section.settings.text }}
+                </p>
+              </div>
+              <div class="bottom_head">
+                {% if section.settings.btn_txt != blank %}
+                    <a href="{{ section.settings.btn_link }}">
+                    {{ section.settings.btn_txt }}
+                    </a>
+                {% endif %}
+                <p class="small_text">
+                  {{ section.settings.small_text }}
+                </p>
+              </div>
+            </div>
+            <div class="col_test">
+              <figure>
+                {% if section.settings.image != blank %}
+                    <img src="{{ section.settings.image | img_url : "master" }}" alt="">
+                {% endif %}
+              </figure>
+            </div>
+          </div>
+          <div class="bottom_cta">
+            <div class="bottom_slider">
+            {% for block in section.blocks %}
+              <div>
+                <div class="slide_slide">
+                  <h2>
+                    {{ block.settings.text }}
+                  </h2>
+                  <div class="bottom_tag">
+                    <div class="star_rating">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="13" viewBox="0 0 14 13" fill="none">
+                        <path
+                          d="M6.65741 0L8.22901 4.83688H13.3148L9.20031 7.82624L10.7719 12.6631L6.65741 9.67376L2.54291 12.6631L4.11451 7.82624L1.38283e-05 4.83688H5.08581L6.65741 0Z"
+                          fill="black" fill-opacity="0.8" />
+                      </svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="13" viewBox="0 0 14 13" fill="none">
+                        <path
+                          d="M6.65741 0L8.22901 4.83688H13.3148L9.20031 7.82624L10.7719 12.6631L6.65741 9.67376L2.54291 12.6631L4.11451 7.82624L1.38283e-05 4.83688H5.08581L6.65741 0Z"
+                          fill="black" fill-opacity="0.8" />
+                      </svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="13" viewBox="0 0 14 13" fill="none">
+                        <path
+                          d="M6.65741 0L8.22901 4.83688H13.3148L9.20031 7.82624L10.7719 12.6631L6.65741 9.67376L2.54291 12.6631L4.11451 7.82624L1.38283e-05 4.83688H5.08581L6.65741 0Z"
+                          fill="black" fill-opacity="0.8" />
+                      </svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="13" viewBox="0 0 14 13" fill="none">
+                        <path
+                          d="M6.65741 0L8.22901 4.83688H13.3148L9.20031 7.82624L10.7719 12.6631L6.65741 9.67376L2.54291 12.6631L4.11451 7.82624L1.38283e-05 4.83688H5.08581L6.65741 0Z"
+                          fill="black" fill-opacity="0.8" />
+                      </svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="13" viewBox="0 0 14 13" fill="none">
+                        <path
+                          d="M6.65741 0L8.22901 4.83688H13.3148L9.20031 7.82624L10.7719 12.6631L6.65741 9.67376L2.54291 12.6631L4.11451 7.82624L1.38283e-05 4.83688H5.08581L6.65741 0Z"
+                          fill="black" fill-opacity="0.8" />
+                      </svg>
+                    </div>
+                    <span class="seperator">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="8" height="7" viewBox="0 0 8 7" fill="none">
+                        <path
+                          d="M8 5.255V1.77641C7.04201 2.35992 5.93132 2.72257 4.7707 2.8308C4.9023 1.81111 5.32695 0.837217 6.00501 0H2.02991C2.6967 0.838344 3.11111 1.81032 3.23478 2.82599C2.06957 2.71081 0.956695 2.3392 0 1.74582V5.22447C0.95799 4.64096 2.06868 4.27832 3.2293 4.17009C3.09754 5.18947 2.6729 6.16304 1.99499 7H5.97009C5.30344 6.16189 4.88905 5.19022 4.76522 4.17483C5.93043 4.29001 7.04331 4.66162 8 5.255Z"
+                          fill="#9333EA" />
+                      </svg>
+                    </span>
+                    <p class="slider_text">
+                     {{ block.settings.title }}
+                    </p>
+                    <span class="seperator">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="8" height="7" viewBox="0 0 8 7" fill="none">
+                        <path
+                          d="M8 5.255V1.77641C7.04201 2.35992 5.93132 2.72257 4.7707 2.8308C4.9023 1.81111 5.32695 0.837217 6.00501 0H2.02991C2.6967 0.838344 3.11111 1.81032 3.23478 2.82599C2.06957 2.71081 0.956695 2.3392 0 1.74582V5.22447C0.95799 4.64096 2.06868 4.27832 3.2293 4.17009C3.09754 5.18947 2.6729 6.16304 1.99499 7H5.97009C5.30344 6.16189 4.88905 5.19022 4.76522 4.17483C5.93043 4.29001 7.04331 4.66162 8 5.255Z"
+                          fill="#9333EA" />
+                      </svg>
+                    </span>
+                    <p class="slider_date">
+                      {{ block.settings.date }}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            {% endfor %}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+<style>
+    
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+}
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section, a {
+	display: block;
+}
+body {
+    overflow-x: hidden;
+   font-family: "Open Sans", sans-serif;
+}
+ol, ul {
+	list-style: none;
+}
+
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+a, a:hover, button{
+    text-decoration: none;
+    transition: 0.3s all;
+}
+img,  svg{
+	display: block;
+	width: 100%;
+}
+.top_head h1 {
+    text-shadow: 0 0 14px rgba(255, 255, 255, 0.50);
+    font-family: "Cormorant", serif;
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%;
+    letter-spacing: -1.4px;
+    background: linear-gradient(90deg, #9333EA 0%, #2563EB 30%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+p.body_text {
+    font-family: "Open Sans", sans-serif;
+    color: rgba(0, 0, 0, 0.80);
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 129%;
+    margin-top: 24px;
+}
+.bottom_head a {
+    color: #FFF;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 155%;
+    letter-spacing: 0.6px;
+    display: block;
+    padding: 12px 24px;
+    border: 1px solid rgba(0, 0, 0, 0.20);
+    background: linear-gradient(90deg, #9333EA 0%, #2563EB 100%);
+    width: fit-content;
+}
+p.small_text {
+    color: rgba(0, 0, 0, 0.80);
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 129%;
+    text-transform: capitalize;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    text-decoration-thickness: 1.2px;
+    margin-top: 16px;
+}
+.col_test img {
+    width: 600px;
+    aspect-ratio: 3/2;
+    border-radius: 0 50px 0 0;
+    border: 1px solid #000;
+}
+.test_row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-gap: 80px;
+  
+}
+.test_wrapper {
+    width: 1440px;
+    margin: 0 auto;
+    max-width: 100%;
+}
+.test_section {
+background-image: url(https://cdn.shopify.com/s/files/1/0797/9830/5024/files/Desktop_Hero.png?v=1763717532);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+padding: 0 16px;
+}
+.col_test {
+    display: flex;
+    flex-direction: column;
+    grid-gap: 32px;
+    align-items: flex-start;
+}
+.test__section {
+    padding: 64px 80px;
+}
+.bottom_cta {
+    border-top: 1px solid rgba(0, 0, 0, 0.50);
+    padding: 48px 41px 0 41px;
+    width: 850px;
+    margin: 48px auto 0 auto;
+    max-width: 100%;
+}
+.slide_slide h2 {
+    color: #000;
+    text-align: center;
+   font-family: "Open Sans", sans-serif;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 155%;
+    letter-spacing: 0.6px;
+  width: 780px;
+    margin: 0 auto 16px auto;
+    max-width: 100%;
+}
+.star_rating svg {
+    width: 14px;
+    aspect-ratio: 1/1;
+}
+.star_rating {
+    display: flex;
+}
+.bottom_tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-gap: 11px;
+    margin-bottom: 16px;
+}
+span.seperator svg {
+    width: 8px;
+    aspect-ratio: 8/7;
+}
+p.slider_text {
+    color: rgba(0, 0, 0, 0.80);
+   font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 155%;
+    letter-spacing: 0.6px;
+}
+p.slider_date {
+    color: rgba(0, 0, 0, 0.80);
+  font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 155%;
+    letter-spacing: 0.6px;
+}
+.bottom_slider .slick-dots li button {
+    padding: 0;
+    width: 8px;
+ height: 8px;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.20);
+}
+.bottom_slider .slick-dots li button:before {
+    content: none;
+}
+.bottom_slider li.slick-active > button {
+    background: #000 !important;
+}
+.bottom_slider .slick-dots {
+    bottom: -22px;
+    display: flex;
+    justify-content: center;
+    grid-gap: 8px;
+}
+.bottom_slider .slick-dots li {
+    margin: 0;
+    width: auto;
+}
+.bottom_slider .slick-arrow {
+    border: 1px solid #000;
+    width: 32px;
+    height: 32px;
+    padding: 3px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+     top: 25px !important;
+    transform: unset !important;
+}
+.bottom_slider .slick-arrow:before {
+    content: '' !important;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 11 11' fill='none'%3E%3Cpath d='M5.42773 0.5C5.44249 0.500128 5.44915 0.502631 5.45215 0.503906C5.45549 0.505333 5.46583 0.510027 5.48242 0.526367L10.1123 5.15625V5.15723C10.1298 5.17491 10.1369 5.18533 10.1387 5.18848V5.18945C10.14 5.1927 10.1416 5.19772 10.1416 5.20801C10.1416 5.21796 10.1406 5.22221 10.1396 5.22461L10.1387 5.22559C10.137 5.22859 10.131 5.23872 10.1152 5.25488L5.47949 9.88672C5.4602 9.9058 5.44799 9.91146 5.44434 9.91309C5.44194 9.91412 5.43769 9.91602 5.42773 9.91602C5.42255 9.916 5.41987 9.91522 5.41895 9.91504H5.41699L5.38965 9.89258L5.38477 9.8877C5.3683 9.87114 5.36392 9.86185 5.36328 9.86035C5.36283 9.85931 5.36133 9.85531 5.36133 9.84375C5.36133 9.83204 5.36291 9.82801 5.36328 9.82715L5.38477 9.7998L9.91016 5.27441H0.567383C0.542799 5.27437 0.53202 5.27059 0.529297 5.26953L0.515625 5.25977L0.504883 5.24609C0.503975 5.24381 0.500001 5.23269 0.5 5.20703C0.5 5.18137 0.503974 5.17025 0.504883 5.16797L0.515625 5.1543C0.523519 5.14641 0.527735 5.14515 0.529297 5.14453C0.53201 5.14348 0.542782 5.13969 0.567383 5.13965H9.91016L9.05664 4.28516L5.38867 0.618164C5.37223 0.601721 5.3674 0.591628 5.36621 0.588867C5.36517 0.586416 5.36342 0.580442 5.36328 0.566406C5.36321 0.559523 5.36387 0.554916 5.36426 0.552734C5.36464 0.550739 5.36482 0.548847 5.36523 0.547852C5.36605 0.545972 5.37003 0.537293 5.38477 0.522461L5.38574 0.521484C5.40149 0.505682 5.41042 0.502255 5.41113 0.501953C5.41195 0.501625 5.41336 0.501298 5.41504 0.500977C5.41711 0.500606 5.42114 0.499958 5.42773 0.5Z' fill='black' stroke='black'/%3E%3C/svg%3E");
+       min-width: 10.642px;
+    min-height: 10.416px;
+    font-size: 0;
+    line-height: 0;
+    opacity: 1;
+    color: #ffffff00;
+    background-color: transparent;
+}
+.bottom_slider .slick-arrow.slick-prev:before {
+    transform: rotate(180deg);
+}
+/*.bottom_slider .slick-arrow.slick-next {
+    right: 5px;
+}
+.bottom_slider .slick-arrow.slick-prev {
+    left: 5px;
+}*/
+
+
+@media only screen and (max-width: 1365.5px) {
+  .col_test img {
+   width: 410px;
+}
+.test_row {
+    grid-gap: 26px;
+}
+.test__section {
+    padding: 48px 20px;
+}  
+}
+
+@media only screen and (max-width: 991.5px) {
+  
+
+.test__section {
+    padding: 48px 0px;
+}   
+.bottom_cta {
+    padding: 24px 0 0 0;
+    margin: 24px auto 0 auto;
+}
+.bottom_slider .slick-arrow {
+    display: none !important;
+}
+.top_head h1, p.body_text {
+    text-align: center;
+}
+p.body_text {
+    margin-top: 12px;
+}
+.bottom_head {
+    margin: 0 auto;
+    text-align: center;
+}
+.bottom_head a {
+    margin: 0 auto;
+}
+.col_test {
+    width: 100%;
+    align-items: center;
+}
+.test_row {
+    flex-direction: column;
+}
+
+}
+@media only screen and (max-width: 767.5px) {
+   .col_test img {
+   width: 100%;
+} 
+.test_section {
+    background-image: url(https://cdn.shopify.com/s/files/1/0797/9830/5024/files/Mobile_Hero.png?v=1763717532);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+}
+</style>
+<script>
+$('.bottom_slider').slick({
+    dots: true,
+    infinite: true,
+    speed: 600,
+    arrows: true,
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    fade: false
+});
+</script>
+
+{% schema %}
+{
+"name": "test section",
+"settings": [
+    {
+    "type": "image_picker",
+    "id": "image",
+    "label": "Image"
+    },
+    {
+    "type": "text",
+    "id": "heading",
+    "label": "Heading"
+    },
+    {
+    "type": "textarea",
+    "id": "text",
+    "label": "Text"
+    },
+    {
+    "type": "text",
+    "id": "btn_txt",
+    "label": "Button Text"
+    },
+    {
+    "type": "url",
+    "id": "btn_link",
+    "label": "Button Link"
+    },
+    {
+    "type": "text",
+    "id": "small_text",
+    "label": "Text"
+    }
+],
+"blocks": [
+    {
+        "type": "text",
+        "name": "text",
+        "settings": [
+        {
+            "type": "textarea",
+            "id": "text",
+            "label": "Text"
+        },
+        {
+            "type": "text",
+            "id": "title",
+            "label": "Title"
+        },
+        {
+            "type": "text",
+            "id": "date",
+            "label": "date"
+        }
+        ]
+    }
+  ],
+"presets": [
+{
+    "name": "test section",
+
+}
+]
+}
+{% endschema %}

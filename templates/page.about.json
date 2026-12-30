@@ -1,0 +1,103 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "1762934871c41b3ca3": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_3b880be_VP4Ydp": {
+          "type": "ai_gen_block_3b880be",
+          "settings": {
+            "heading_text": "Welcome to our store",
+            "heading_tag": "h2",
+            "text_alignment": "center",
+            "font_size": 48,
+            "font_weight": "700",
+            "text_color": "#ffffff",
+            "glow_color": "#ff0000",
+            "glow_intensity": 10,
+            "animation_speed": 2
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_3b880be_VP4Ydp"
+      ],
+      "settings": {}
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "1762932139128bfa81": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_afc21bc_zCQh4d": {
+          "type": "ai_gen_block_afc21bc",
+          "settings": {
+            "title": "What our customers say",
+            "subtitle": "Don't just take our word for it",
+            "testimonial_1_name": "Sarah Johnson",
+            "testimonial_1_position": "Marketing Director",
+            "testimonial_1_quote": "This product has completely transformed the way we do business. Highly recommended!",
+            "testimonial_2_name": "Michael Chen",
+            "testimonial_2_position": "CEO",
+            "testimonial_2_quote": "Outstanding quality and exceptional customer service. We couldn't be happier with our purchase.",
+            "testimonial_3_name": "Emily Rodriguez",
+            "testimonial_3_position": "Product Manager",
+            "testimonial_3_quote": "The attention to detail is incredible. This has exceeded all our expectations.",
+            "testimonial_4_name": "grv",
+            "testimonial_4_position": "dev",
+            "testimonial_4_quote": "12345",
+            "testimonial_4_image": "shopify://shop_images/Main_0a4e9096-021a-4c1e-8750-24b233166a12.jpg",
+            "testimonial_5_name": "",
+            "testimonial_5_position": "",
+            "testimonial_5_quote": "",
+            "testimonial_6_name": "",
+            "testimonial_6_position": "",
+            "testimonial_6_quote": "",
+            "autoplay": true,
+            "autoplay_speed": 5,
+            "card_gap": 20,
+            "background_color": "#ffffff",
+            "card_background": "#f9f9f9",
+            "text_color": "#121212",
+            "button_color": "#121212",
+            "button_hover_color": "#000000",
+            "button_icon_color": "#ffffff",
+            "max_width": 1200,
+            "card_border_radius": 8,
+            "image_size": 60,
+            "title_size": 32,
+            "subtitle_size": 16,
+            "quote_size": 16,
+            "name_size": 16,
+            "position_size": 14
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_afc21bc_zCQh4d"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "1762934871c41b3ca3",
+    "main",
+    "1762932139128bfa81"
+  ]
+}

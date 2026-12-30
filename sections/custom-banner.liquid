@@ -1,0 +1,199 @@
+<section class="hydration-section">
+  <div class="hydration-grid">
+
+    <div class="hydration-content">
+      {% if section.settings.heading != blank %}
+        <h2>{{ section.settings.heading }}</h2>
+      {% endif %}
+
+      <div class="info-table">
+        {% for block in section.blocks %}
+          <div class="info-row">
+            <div class="info-label">{{ block.settings.label }}</div>
+            <div class="info-value">{{ block.settings.value }}</div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="hydration-image">
+      {% if section.settings.image %}
+        {{
+          section.settings.image
+          | image_url: width: 1600
+          | image_tag:
+          loading: 'lazy',
+          widths: '600,800,1200,1600',
+          class: 'cover-image'
+        }}
+      {% endif %}
+    </div>
+
+  </div>
+</section>
+
+<style>
+.hydration-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    min-height:620px;
+}
+
+.hydration-content{
+    background:#f6f4ef;
+    padding:70px 50px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.hydration-content h2{
+    font-size:54px;
+    line-height:1.08;
+    font-weight:400;
+    color:#6f675f;
+    margin:0 0 60px;
+}
+
+.info-table{
+    width:100%;
+    border-top:1px solid #ddd;
+}
+
+.info-row{
+    display:grid;
+    grid-template-columns:180px 1fr;
+    border-bottom:1px solid #ddd;
+    padding:18px 0;
+    align-items:center;
+}
+
+.info-label{
+    font-size:14px;
+    font-weight:700;
+    color:#6f675f;
+    text-transform:uppercase;
+}
+
+.info-value{
+    text-align:right;
+    font-size:16px;
+    color:#6f675f;
+}
+
+.hydration-image{
+    height:100%;
+}
+
+.cover-image{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+@media(max-width:768px){
+
+.hydration-grid{
+    grid-template-columns:1fr;
+}
+
+.hydration-image{
+    order:-1;
+    height:420px;
+}
+
+.hydration-content{
+    padding:40px 24px;
+}
+
+.hydration-content h2{
+    font-size:34px;
+    margin-bottom:35px;
+}
+
+.info-row{
+    grid-template-columns:1fr;
+    gap:8px;
+}
+
+.info-value{
+    text-align:left;
+}
+
+}
+</style>
+
+{% schema %}
+{
+  "name": "Hydration Split",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Potent <strong>HYDRATION</strong> with a soft<strong>SHIMMER</strong> finish."
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Right Image"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "name": "Table Row",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "GOOD FOR:"
+        },
+        {
+          "type": "text",
+          "id": "value",
+          "label": "Value",
+          "default": "All skin types"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hydration Split",
+      "blocks": [
+        {
+          "type": "row",
+          "settings": {
+            "label": "GOOD FOR:",
+            "value": "All skin types"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "FEELS LIKE:",
+            "value": "Lightweight, milky texture"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "LOOKS LIKE:",
+            "value": "A sheer glow with soft pink shimmer"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "AWARD:",
+            "value": "Seal of Acceptance™ from the National Eczema Association"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
